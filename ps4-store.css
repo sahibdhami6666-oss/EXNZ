@@ -1,1 +1,37 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#15366a 0,transparent 38%),#070c17;color:#f4f7ff;font-family:Arial,Segoe UI,sans-serif;min-height:100vh}.top{height:68px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;background:#080e1beF;border-bottom:1px solid #ffffff20;position:sticky;top:0;z-index:4}.brand{color:white;text-decoration:none;font-weight:900;letter-spacing:2px;font-size:21px;display:flex;align-items:center;gap:10px}.brand b{background:#1767e8;border-radius:9px;padding:7px 11px}.brand small{font-size:10px;color:#8da9d7;letter-spacing:2px;margin-left:7px}.status{font-size:11px;color:#a9c4eb;letter-spacing:1px}.status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#54e2a1;margin-right:8px}main{max-width:1400px;margin:auto;padding:0 5vw}.welcome{padding:56px 0 35px}.eyebrow{font-size:11px;letter-spacing:3px;color:#78aaff;font-weight:bold}.welcome h1{font-size:clamp(42px,7vw,78px);line-height:.98;letter-spacing:-3px;margin:15px 0}.welcome h1 span{color:#7eaaff}.lead{color:#aab8d0;font-size:17px}.keys{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;color:#a9b7ce;font-size:12px}.keys b{color:#fff;font-size:10px;margin-left:5px}.bar{display:grid;grid-template-columns:auto minmax(150px,1fr) auto minmax(130px,.6fr) auto minmax(130px,.6fr);gap:12px;align-items:center;padding:18px;background:#101b30;border:1px solid #ffffff1b;border-radius:14px}.bar label{font-size:10px;letter-spacing:1px;color:#91a8cc}.bar input,.bar select{width:100%;min-height:43px;background:#091222;color:white;border:1px solid #344766;border-radius:8px;padding:0 12px;font-size:14px}.section-head{display:flex;align-items:end;justify-content:space-between;margin:42px 0 18px}.section-head h2{margin:8px 0 0;font-size:30px}.section-head span{color:#9caecc;font-size:12px}.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;padding-bottom:50px}.game{background:linear-gradient(155deg,#172641,#0d1628);border:2px solid #263a5a;border-radius:13px;overflow:hidden;min-width:0;transition:border-color .15s,transform .15s;cursor:pointer;outline:none}.game:focus,.game.selected{border-color:#75aaff;transform:translateY(-3px);box-shadow:0 0 0 3px #4d8ff344}.cover{height:235px;background:linear-gradient(135deg,#1c3762,#101827);display:grid;place-items:center;color:#8cb7ff;font-size:38px;overflow:hidden}.cover img{width:100%;height:100%;object-fit:cover}.gamebody{padding:14px}.game h3{font-size:17px;margin:0 0 8px}.game p{font-size:12px;color:#a9b8d0;line-height:1.5;margin:0 0 10px;min-height:36px}.meta{font-size:10px;color:#83a7dc;letter-spacing:.5px}.message{grid-column:1/-1;padding:30px;border:1px dashed #405777;border-radius:12px;color:#afbdd3}.details{margin:10px 0 55px;padding:24px;background:#111e34;border:1px solid #34496b;border-radius:15px}.back{background:#20395e;color:white;border:1px solid #496994;padding:12px 18px;border-radius:8px;font-weight:bold;margin-bottom:20px}.detail-layout{display:grid;grid-template-columns:minmax(180px,300px) 1fr;gap:25px}.detail-cover{width:100%;max-height:420px;object-fit:cover;border-radius:10px}.detail-copy h2{font-size:30px;margin:0 0 10px}.detail-copy p{color:#c0cce0;line-height:1.65}.shots{display:flex;gap:10px;flex-wrap:wrap}.shots img{width:180px;max-width:45%;border-radius:7px}.download{display:inline-block;background:#2877ed;color:white;text-decoration:none;padding:13px 18px;border-radius:8px;font-weight:bold;margin-top:12px}.muted{color:#9aabc5}footer{border-top:1px solid #ffffff20;padding:24px 5vw;display:flex;justify-content:space-between;color:#8193b0;font-size:11px;letter-spacing:1px}footer a{color:#9ec0ff}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#19345c;border:1px solid #6a9fe8;color:#fff;padding:12px 18px;border-radius:9px;display:none;z-index:8}@media(max-width:760px){.bar{grid-template-columns:1fr 1fr}.bar label{display:none}.bar input{grid-column:1/-1}.welcome{padding-top:35px}.detail-layout{grid-template-columns:1fr}.detail-cover{max-width:230px}.cover{height:210px}.games{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.gamebody{padding:10px}.game h3{font-size:14px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
+
+/* EXNZ controller-navigation focus improvements. Existing store styling is preserved. */
+.game:focus-visible,
+.game.selected {
+  outline: 3px solid #8bb8ff;
+  outline-offset: 3px;
+  border-color: #8bb8ff;
+  box-shadow: 0 0 0 5px #4d8ff355, 0 12px 28px #0008;
+  transform: translateY(-4px) scale(1.015);
+}
+.game,
+.back,
+.download,
+#search,
+#category,
+#sort {
+  scroll-margin: 100px;
+}
+.back:focus-visible,
+.download:focus-visible,
+#search:focus-visible,
+#category:focus-visible,
+#sort:focus-visible {
+  outline: 3px solid #8bb8ff;
+  outline-offset: 4px;
+}
+button,
+.game,
+.download,
+select,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+@media (prefers-reduced-motion: reduce) {
+  .game { transition: none !important; }
+}
